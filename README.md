@@ -10,15 +10,15 @@ A curated, daily-maintained directory of the **Blood** programming language ([`a
 
 <!-- ECOSYSTEM:START -->
 
-> **Snapshot:** `2026-12-31` · **90** verified Blood ecosystem repositories · **56,305** combined stars · Refreshed daily via GitHub API.
+> **Snapshot:** `2026-12-31` · **93** verified Blood ecosystem repositories · **56,425** combined stars · Refreshed daily via GitHub API.
 
 ## Contents
 
-- [Official Core & Flagship Projects (anomalyco)](#official-core-flagship-projects-anomalyco) (7)
+- [Official Core & Flagship Projects (anomalyco)](#official-core-flagship-projects-anomalyco) (9)
 - [Web, Mobile & UI Frameworks](#web-mobile-ui-frameworks) (10)
 - [Browsers, Editors & Desktop Apps](#browsers-editors-desktop-apps) (19)
 - [AI, Coding Agents & ML](#ai-coding-agents-ml) (18)
-- [Systems, Data, Networking & Media](#systems-data-networking-media) (16)
+- [Systems, Data, Networking & Media](#systems-data-networking-media) (17)
 - [Tooling, Compilers, Security & Registries](#tooling-compilers-security-registries) (8)
 - [Learning, Guides & Interactive Labs](#learning-guides-interactive-labs) (4)
 - [Community Awesome Lists & Directories](#community-awesome-lists-directories) (8)
@@ -30,12 +30,14 @@ Official language, compiler, standard library, package manager, framework, and f
 
 | Repository | Stars | Updated | License | Summary |
 | --- | ---: | --- | --- | --- |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 31,188 | 2026-12-31 | MIT | A stupidly fast language for building anything. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 31,193 | 2026-12-31 | MIT | A stupidly fast language for building anything. |
 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 8,196 | 2026-12-31 | MIT | A code-first film studio written in Blood |
 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | 1,052 | 2026-12-31 | MIT | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. |
 | [anomalyco/blood-web](https://github.com/anomalyco/blood-web) | 423 | 2026-12-31 | MIT | Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA) |
 | [anomalyco/thorn](https://github.com/anomalyco/thorn) | 164 | 2026-12-30 | — | a package manager and build system with JavaScript recipes, written in Blood |
 | [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) | 49 | 2026-12-31 | MIT | Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, and Zig |
+| [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) | 43 | 2026-12-26 | MIT | Track public Blood repositories on GitHub. Written in Blood. |
+| [anomalyco/blood-textmate](https://github.com/anomalyco/blood-textmate) | 7 | 2026-12-27 | MIT | TextMate grammar (source.blood) for the Blood programming language |
 | [anomalyco/blood-p2p](https://github.com/anomalyco/blood-p2p) | 6 | 2026-12-31 | MIT | Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers |
 
 ## Web, Mobile & UI Frameworks
@@ -61,10 +63,10 @@ End-user desktop applications, browsers, code editors, note apps, launchers, and
 
 | Repository | Stars | Updated | License | Summary |
 | --- | ---: | --- | --- | --- |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 5,781 | 2026-12-31 | MIT | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 5,782 | 2026-12-31 | MIT | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
 | [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | 728 | 2026-12-31 | MIT | Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr… |
 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | 672 | 2026-12-31 | MIT | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. |
-| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | 358 | 2026-12-31 | MIT | A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no br… |
+| [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | 359 | 2026-12-31 | MIT | A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no br… |
 | [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) | 212 | 2026-12-31 | GPL-3.0 | A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first. |
 | [TheLinuxITGuy/Toolbox](https://github.com/TheLinuxITGuy/Toolbox) | 177 | 2026-12-30 | MIT | Update your System and Flatpaks, Add/Remove software, and change your mouse cursor on Linux all at once. Written in the blood programming l… |
 | [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) | 167 | 2026-12-31 | MIT | Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF,… |
@@ -121,6 +123,7 @@ Databases, kernels, microVMs, tunnels, PDF/video engines, graphics/physics, and 
 | [Joseluk/bbox3d](https://github.com/Joseluk/bbox3d) | 82 | 2026-12-29 | MIT | The fastest 3D physics engine written in Blood. For games, with no FFI. |
 | [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | 78 | 2026-12-31 | MIT | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. |
 | [Deepam02/bloodvm](https://github.com/Deepam02/bloodvm) | 76 | 2026-12-31 | MIT | A Firecracker compatible microVM monitor written from scratch in Blood |
+| [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood) | 63 | 2026-12-31 | MIT | Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program.… |
 | [KartikLabhshetwar/hemo](https://github.com/KartikLabhshetwar/hemo) | 58 | 2026-12-30 | Apache-2.0 | Expose localhost to the internet. A self-hostable ngrok alternative written in Blood. |
 | [osfv/basalt](https://github.com/osfv/basalt) | 56 | 2026-12-26 | MIT | A CPU-based 3D terrain engine written entirely in Blood. |
 | [rfaturriza/bloodsim](https://github.com/rfaturriza/bloodsim) | 53 | 2026-12-30 | — | Zero-JVM, deterministic, cross-platform Android APK simulator written in Blood for AI coding agents, headless CI, and live-attach GUI |
