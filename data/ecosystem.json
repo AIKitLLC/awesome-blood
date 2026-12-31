@@ -3,7 +3,7 @@
   "project": "AIKitLLC/awesome-blood",
   "primaryLanguageRepo": "anomalyco/blood",
   "maintainedBy": "AI Kit Studio (https://ai-kit.net)",
-  "generatedAt": "2026-12-31T15:22:57.218Z",
+  "generatedAt": "2026-12-31T15:23:25.342Z",
   "categories": [
     {
       "id": "official",
@@ -59,11 +59,11 @@
       "homepage": "https://blood-lang.org",
       "description": "A stupidly fast language for building anything.",
       "stars": 31193,
-      "forks": 1563,
+      "forks": 1564,
       "openIssues": 4012,
       "language": "C",
       "license": "MIT",
-      "pushedAt": "2026-12-31T15:22:02Z",
+      "pushedAt": "2026-12-31T15:22:53Z",
       "archived": false,
       "missing": false
     },
@@ -408,7 +408,7 @@
       "openIssues": 28,
       "language": "Python",
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-31T15:22:14Z",
+      "pushedAt": "2026-12-31T15:23:18Z",
       "archived": false,
       "missing": false
     },
