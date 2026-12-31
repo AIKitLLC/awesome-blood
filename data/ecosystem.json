@@ -623,6 +623,10 @@
       "missing": false
     },
     {
+      "fullName": "kriai/drip",
+      "category": "browsers_desktop"
+    },
+    {
       "fullName": "Heman10x-NGU/llama.blood",
       "category": "ai_agents_ml",
       "url": "https://github.com/Heman10x-NGU/llama.blood",
