@@ -25,6 +25,7 @@ node scripts/refresh.mjs --check
 ## More from AI Kit
 
 - [UI UX Pro Max — AI Kit Edition](https://github.com/AIKitLLC/ui-ux-pro-max-skill) — Design skill for AI coding agents covering UI/UX, game design, and 3D, with a [master prompt](https://github.com/AIKitLLC/ui-ux-pro-max-skill/blob/main/MASTER-PROMPT.txt) and a [skill taxonomy](https://github.com/AIKitLLC/ui-ux-pro-max-skill/blob/main/docs/SKILL-TAXONOMY.md).
+- [Game & Product Design Skills — AI Kit Edition](https://github.com/AIKitLLC/game-product-design-skills) — Standalone skill for game and product design: tactics, psychology, economy, polish, one-page design maps, and realistic 3D prompting.
 - [AI Kit Fleet](https://github.com/AIKitLLC/aikit-fleet) — SDKs and CLI for AI Kit Studio.
 - [ai-kit.net](https://ai-kit.net) — AI Kit products and services.
 - [All AI Kit open-source projects](https://github.com/AIKitLLC?tab=repositories)
