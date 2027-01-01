@@ -1,12 +1,33 @@
 # Awesome Blood [![Daily Refresh](https://github.com/AIKitLLC/awesome-blood/actions/workflows/daily-refresh.yml/badge.svg)](https://github.com/AIKitLLC/awesome-blood/actions/workflows/daily-refresh.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A curated, daily-maintained directory of the **Blood** programming language ([`anomalyco/blood`](https://github.com/anomalyco/blood), [blood-lang.org](https://blood-lang.org/)) ecosystem — refreshed automatically from the GitHub API and maintained through **AI Kit Studio**.
+A curated directory for finding tools, frameworks, apps, and learning resources built with the **Blood** programming language ([`anomalyco/blood`](https://github.com/anomalyco/blood), [blood-lang.org](https://blood-lang.org/)). Maintained by [AI Kit](https://ai-kit.net) through AI Kit Studio, with GitHub metadata refreshed daily.
+
+**[Browse categories](#contents)** · **[JSON data](data/ecosystem.json)** · **[Guides](#articles--external-guides)** · **[Suggest a project](CONTRIBUTING.md)** · **[AI Kit](https://ai-kit.net)**
 
 > [!WARNING]
 > **Pre-alpha notice:** Upstream `anomalyco/blood` is explicitly pre-alpha — expect breaking changes before 1.0, unfinished ownership-checker edge cases, and unaudited cryptography packages (`std.crypto`, `pkg/tls`, `pkg/jwt`). Evaluate for experiments, tooling, and benchmarks rather than production security boundaries.
 
 > [!NOTE]
 > **Disambiguation:** This directory tracks **Anomaly's Blood** (`anomalyco/blood`, launched December 2026 — LLVM + Wasm, compile-time ownership without GC/lifetimes, typed `needs`/`fails` effects). It is unrelated to [`jkindrix/blood`](https://github.com/jkindrix/blood) (separate research compiler) and Blood32 (esolang).
+
+## Quick Start
+
+1. Jump to the [catalog contents](#contents), or start with the [official Blood repository](https://github.com/anomalyco/blood) and [blood-lang.org](https://blood-lang.org/).
+2. Give your agent the machine-readable catalog: [raw ecosystem JSON](https://raw.githubusercontent.com/AIKitLLC/awesome-blood/main/data/ecosystem.json).
+3. To work locally, clone this repository and validate it with Node.js 22+ (no npm dependencies):
+
+```bash
+git clone https://github.com/AIKitLLC/awesome-blood.git
+cd awesome-blood
+node scripts/refresh.mjs --check
+```
+
+## More from AI Kit
+
+- [UI UX Pro Max — AI Kit Edition](https://github.com/AIKitLLC/ui-ux-pro-max-skill) — Design skill for AI coding agents covering UI/UX, game design, and 3D, with a [master prompt](https://github.com/AIKitLLC/ui-ux-pro-max-skill/blob/main/MASTER-PROMPT.txt) and a [skill taxonomy](https://github.com/AIKitLLC/ui-ux-pro-max-skill/blob/main/docs/SKILL-TAXONOMY.md).
+- [AI Kit Fleet](https://github.com/AIKitLLC/aikit-fleet) — SDKs and CLI for AI Kit Studio.
+- [ai-kit.net](https://ai-kit.net) — AI Kit products and services.
+- [All AI Kit open-source projects](https://github.com/AIKitLLC?tab=repositories)
 
 <!-- ECOSYSTEM:START -->
 
