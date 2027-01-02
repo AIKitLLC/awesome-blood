@@ -129,6 +129,21 @@
       "missing": false
     },
     {
+      "fullName": "anomalyco/blood-sound",
+      "category": "official",
+      "url": "https://github.com/anomalyco/blood-sound",
+      "homepage": null,
+      "description": "A code-first sound studio written in Blood",
+      "stars": 425,
+      "forks": 24,
+      "openIssues": 3,
+      "language": "C",
+      "license": "MIT",
+      "pushedAt": "2027-01-02T11:29:37Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "anomalyco/thorn",
       "category": "official",
       "url": "https://github.com/anomalyco/thorn",
@@ -339,6 +354,22 @@
       "missing": false
     },
     {
+      "fullName": "Aditya-thesys/openui-blood",
+      "category": "web_ui_mobile",
+      "note": "Streaming OpenUI Lang parser for generative UI, rebuilt in Blood.",
+      "url": "https://github.com/Aditya-thesys/openui-blood",
+      "homepage": null,
+      "description": null,
+      "stars": 39,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2027-01-01T12:49:49Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "dazacode/bloodcn",
       "category": "web_ui_mobile",
       "url": "https://github.com/dazacode/bloodcn",
@@ -410,6 +441,22 @@
       "language": "HTML",
       "license": "MIT",
       "pushedAt": "2026-12-31T08:59:13Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "mohakchakraborty2004/bloodroid-studio",
+      "category": "browsers_desktop",
+      "note": "Desktop IDE for Android with a sandboxed Electron interface and a native Blood backend.",
+      "url": "https://github.com/mohakchakraborty2004/bloodroid-studio",
+      "homepage": null,
+      "description": null,
+      "stars": 321,
+      "forks": 28,
+      "openIssues": 38,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2027-01-02T11:38:28Z",
       "archived": false,
       "missing": false
     },
@@ -656,6 +703,22 @@
       "missing": false
     },
     {
+      "fullName": "thdxr/bloodblock",
+      "category": "browsers_desktop",
+      "note": "Browser extension that uses your X session to block accounts automatically. Live blocking is on by default; dry run is available.",
+      "url": "https://github.com/thdxr/bloodblock",
+      "homepage": null,
+      "description": "A browser extension that blocks every person on X with the string \"blood\" in their tweet. Written in Blood + blood-web.",
+      "stars": 30,
+      "forks": 1,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2027-01-01T02:01:07Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "TheLinuxITGuy/omarchy-media-writer",
       "category": "browsers_desktop",
       "url": "https://github.com/TheLinuxITGuy/omarchy-media-writer",
@@ -671,6 +734,21 @@
       "missing": false
     },
     {
+      "fullName": "ThunderKhan/slay",
+      "category": "browsers_desktop",
+      "url": "https://github.com/ThunderKhan/slay",
+      "homepage": "https://slay-cli.vercel.app/",
+      "description": "Native, open-source CLI for reclaiming disk space from development dependencies, caches and build artifacts. Written in Blood.",
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2027-01-01T15:42:30Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "kriai/drip",
       "category": "browsers_desktop",
       "url": "https://github.com/kriai/drip",
@@ -682,6 +760,22 @@
       "language": "Objective-C",
       "license": "MIT",
       "pushedAt": "2027-01-01T19:23:51Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "firecrawl/firecrawl-blood",
+      "category": "ai_agents_ml",
+      "note": "Local Firecrawl rewrite in Blood with MCP. Firecrawl Cloud is used by default for some requests; FIRECRAWL_CLOUD=off disables it.",
+      "url": "https://github.com/firecrawl/firecrawl-blood",
+      "homepage": null,
+      "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
+      "stars": 439,
+      "forks": 29,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "pushedAt": "2027-01-01T15:15:08Z",
       "archived": false,
       "missing": false
     },
@@ -1033,6 +1127,22 @@
       "missing": false
     },
     {
+      "fullName": "ogentoai/bloodseo",
+      "category": "systems_data_net",
+      "note": "Semrush and Ahrefs alternative rebuilt in Blood; a single local program for SEO audits and research.",
+      "url": "https://github.com/ogentoai/bloodseo",
+      "homepage": "https://ogentoai.github.io/bloodseo/",
+      "description": "The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you and your AI agent. OpenSEO, rebuilt in Blood.",
+      "stars": 179,
+      "forks": 8,
+      "openIssues": 1,
+      "language": "CSS",
+      "license": "MIT",
+      "pushedAt": "2027-01-02T11:31:44Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "0xkernveil/BloodDB",
       "category": "systems_data_net",
       "url": "https://github.com/0xkernveil/BloodDB",
@@ -1274,6 +1384,36 @@
       "missing": false
     },
     {
+      "fullName": "0motionguy/coldblood",
+      "category": "systems_data_net",
+      "url": "https://github.com/0motionguy/coldblood",
+      "homepage": "https://coldblood.dev",
+      "description": "Scrape in cold blood: web pages, PDFs, Office files and whole websites as clean data, on your own machine. Its engines are written in Blood and sealed in WebAssembly.",
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2027-01-02T11:23:27Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "TurboDocx/html-to-docx-blood",
+      "category": "systems_data_net",
+      "url": "https://github.com/TurboDocx/html-to-docx-blood",
+      "homepage": null,
+      "description": "HTML to DOCX converter, ported to Blood from @turbodocx/html-to-docx",
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2027-01-01T23:03:35Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "yuriharrison/Tokiobleeds",
       "category": "systems_data_net",
       "url": "https://github.com/yuriharrison/Tokiobleeds",
@@ -1394,6 +1534,21 @@
       "missing": false
     },
     {
+      "fullName": "bebuu-998/rust-vs-blood-dijkstra",
+      "category": "tools_security",
+      "url": "https://github.com/bebuu-998/rust-vs-blood-dijkstra",
+      "homepage": null,
+      "description": "Rust vs Blood on three real London routes. Dijkstra, 126 timed searches, verified paths and a 2,000× slow-motion replay.",
+      "stars": 11,
+      "forks": 5,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "pushedAt": "2026-12-31T11:59:25Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "LegacyCodeHQ/vscode-blood",
       "category": "tools_security",
       "url": "https://github.com/LegacyCodeHQ/vscode-blood",
@@ -1405,6 +1560,37 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "pushedAt": "2027-01-01T13:27:51Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "Twigpine/hemoglob",
+      "category": "tools_security",
+      "note": "Unofficial Blood port of the minimatch glob matcher, tested against the original.",
+      "url": "https://github.com/Twigpine/hemoglob",
+      "homepage": null,
+      "description": "minimatch, rewritten in Blood. Same answers as the original on 5,401,418 tests. An unofficial port, by Twigpine.",
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "BlueOak-1.0.0",
+      "pushedAt": "2027-01-01T03:47:20Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "filipecabaco/bloodier",
+      "category": "tools_security",
+      "url": "https://github.com/filipecabaco/bloodier",
+      "homepage": null,
+      "description": "Blood <=> Elixir toolkit",
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Elixir",
+      "license": "MIT",
+      "pushedAt": "2026-12-31T13:48:17Z",
       "archived": false,
       "missing": false
     },
@@ -1574,6 +1760,22 @@
       "missing": false
     },
     {
+      "fullName": "waynesutton/blood-convex-quickstart-demo",
+      "category": "awesome_lists",
+      "note": "bloodbath: community index of Blood apps, tools and resources, plus an unofficial Convex quickstart.",
+      "url": "https://github.com/waynesutton/blood-convex-quickstart-demo",
+      "homepage": "https://bloodbath.sh/",
+      "description": "Blood community index of apps, tools and resources built with Anomaly's Blood language and convex quickstart",
+      "stars": 22,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "pushedAt": "2027-01-02T10:55:09Z",
+      "archived": false,
+      "missing": false
+    },
+    {
       "fullName": "ibraschwan/awesome-blood",
       "category": "awesome_lists",
       "url": "https://github.com/ibraschwan/awesome-blood",
@@ -1585,6 +1787,22 @@
       "language": "Python",
       "license": "CC0-1.0",
       "pushedAt": "2027-01-01T08:49:58Z",
+      "archived": false,
+      "missing": false
+    },
+    {
+      "fullName": "Vhailors/blood-projects",
+      "category": "awesome_lists",
+      "note": "Public data behind Built with Blood, an unofficial directory of Blood projects organized by the tool each replaces.",
+      "url": "https://github.com/Vhailors/blood-projects",
+      "homepage": "https://builtwithblood.com",
+      "description": "Public projects written in Blood, and the corrections people make to the list.",
+      "stars": 0,
+      "forks": 1,
+      "openIssues": 12,
+      "language": null,
+      "license": "CC-BY-4.0",
+      "pushedAt": "2027-01-01T06:17:05Z",
       "archived": false,
       "missing": false
     },
@@ -1603,10 +1821,6 @@
       "pushedAt": "2026-12-12T21:29:18Z",
       "archived": false,
       "missing": false
-    },
-    {
-      "fullName": "0motionguy/coldblood",
-      "category": "systems_data_net"
     }
   ]
 }
