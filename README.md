@@ -32,18 +32,18 @@ node scripts/refresh.mjs --check
 
 <!-- ECOSYSTEM:START -->
 
-> **Snapshot:** `2027-01-02` · **102** verified Blood ecosystem repositories · **70,985** combined stars · Refreshed daily via GitHub API.
+> **Snapshot:** `2027-01-02` · **116** verified Blood ecosystem repositories · **72,469** combined stars · Refreshed daily via GitHub API.
 
 ## Contents
 
-- [Official Core & Flagship Projects (anomalyco)](#official-core-flagship-projects-anomalyco) (10)
-- [Web, Mobile & UI Frameworks](#web-mobile-ui-frameworks) (10)
-- [Browsers, Editors & Desktop Apps](#browsers-editors-desktop-apps) (22)
-- [AI, Coding Agents & ML](#ai-coding-agents-ml) (19)
-- [Systems, Data, Networking & Media](#systems-data-networking-media) (21)
-- [Tooling, Compilers, Security & Registries](#tooling-compilers-security-registries) (8)
+- [Official Core & Flagship Projects (anomalyco)](#official-core-flagship-projects-anomalyco) (11)
+- [Web, Mobile & UI Frameworks](#web-mobile-ui-frameworks) (11)
+- [Browsers, Editors & Desktop Apps](#browsers-editors-desktop-apps) (25)
+- [AI, Coding Agents & ML](#ai-coding-agents-ml) (20)
+- [Systems, Data, Networking & Media](#systems-data-networking-media) (24)
+- [Tooling, Compilers, Security & Registries](#tooling-compilers-security-registries) (11)
 - [Learning, Guides & Interactive Labs](#learning-guides-interactive-labs) (4)
-- [Community Awesome Lists & Directories](#community-awesome-lists-directories) (8)
+- [Community Awesome Lists & Directories](#community-awesome-lists-directories) (10)
 - [Disambiguation (Unrelated Projects Named Blood)](#disambiguation-unrelated-projects-named-blood) (1)
 
 ## Official Core & Flagship Projects (anomalyco)
@@ -57,6 +57,7 @@ Official language, compiler, standard library, package manager, framework, and f
 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | 2,353 | 2027-01-02 | MIT | Figma alternative. Browser-based design, photo editing, live shaders, and code on one canvas, with no account required. |
 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | 1,491 | 2027-01-02 | MIT | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. |
 | [anomalyco/blood-web](https://github.com/anomalyco/blood-web) | 615 | 2027-01-02 | MIT | Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA) |
+| [anomalyco/blood-sound](https://github.com/anomalyco/blood-sound) | 425 | 2027-01-02 | MIT | A code-first sound studio written in Blood |
 | [anomalyco/thorn](https://github.com/anomalyco/thorn) | 180 | 2026-12-31 | — | a package manager and build system with JavaScript recipes, written in Blood |
 | [anomalyco/blood-p2p](https://github.com/anomalyco/blood-p2p) | 169 | 2027-01-02 | MIT | Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers |
 | [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) | 57 | 2026-12-31 | MIT | Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, and Zig |
@@ -78,6 +79,7 @@ Web frameworks, native mobile bridges, UI component libraries, runtimes, and aut
 | [s4wave/BloodJS](https://github.com/s4wave/BloodJS) | 51 | 2026-12-30 | — | JavaScript engine written in Blood |
 | [baronunread/blood-oath](https://github.com/baronunread/blood-oath) | 44 | 2027-01-02 | MIT | Accounts and sign-in for Blood apps |
 | [ryuzcorp/blade](https://github.com/ryuzcorp/blade) | 40 | 2027-01-02 | Apache-2.0 | Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood |
+| [Aditya-thesys/openui-blood](https://github.com/Aditya-thesys/openui-blood) | 39 | 2027-01-01 | MIT | Streaming OpenUI Lang parser for generative UI, rebuilt in Blood. |
 | [dazacode/bloodcn](https://github.com/dazacode/bloodcn) | 27 | 2026-12-27 | MIT | shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes in light/dark, zero-allocation frames, headless… |
 
 ## Browsers, Editors & Desktop Apps
@@ -90,6 +92,7 @@ End-user desktop applications, browsers, code editors, note apps, launchers, and
 | [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | 1,200 | 2027-01-02 | MIT | Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr… |
 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | 853 | 2027-01-02 | MIT | A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. |
 | [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas) | 367 | 2026-12-31 | MIT | A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no br… |
+| [mohakchakraborty2004/bloodroid-studio](https://github.com/mohakchakraborty2004/bloodroid-studio) | 321 | 2027-01-02 | Apache-2.0 | Desktop IDE for Android with a sandboxed Electron interface and a native Blood backend. |
 | [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) | 269 | 2027-01-02 | GPL-3.0 | A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first. |
 | [DevModee/BloodVault](https://github.com/DevModee/BloodVault) | 258 | 2027-01-02 | MIT | Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search. |
 | [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) | 192 | 2027-01-01 | MIT | Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF,… |
@@ -106,7 +109,9 @@ End-user desktop applications, browsers, code editors, note apps, launchers, and
 | [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) | 65 | 2026-12-25 | MIT | Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rus… |
 | [ahmed-dev25/bloodnote](https://github.com/ahmed-dev25/bloodnote) | 53 | 2026-12-27 | MIT | Local-first Obsidian-compatible Markdown notes app for Windows, written in pure Blood |
 | [tuancookiez-hub/bloodscreen](https://github.com/tuancookiez-hub/bloodscreen) | 48 | 2027-01-02 | MIT | Screen Studio alternative. Windows 11 screen recorder and demo editor with automatic zoom and captions. |
+| [thdxr/bloodblock](https://github.com/thdxr/bloodblock) | 30 | 2027-01-01 | MIT | Browser extension that uses your X session to block accounts automatically. Live blocking is on by default; dry run is available. |
 | [TheLinuxITGuy/omarchy-media-writer](https://github.com/TheLinuxITGuy/omarchy-media-writer) | 13 | 2026-12-30 | MIT | Write Omarchy to a USB drive: pick your hardware, and it downloads, checks, writes and verifies the image. Written in the blood programming… |
+| [ThunderKhan/slay](https://github.com/ThunderKhan/slay) | 5 | 2027-01-01 | MIT | Native, open-source CLI for reclaiming disk space from development dependencies, caches and build artifacts. Written in Blood. |
 | [kriai/drip](https://github.com/kriai/drip) | 2 | 2027-01-01 | MIT | Private dictation for the Mac: hold a key, speak, and your words are typed where the cursor is. Runs on your own computer. Written in Blood. |
 
 ## AI, Coding Agents & ML
@@ -115,6 +120,7 @@ LLM/STT inference engines, tensor libraries, MCP servers, security firewalls, an
 
 | Repository | Stars | Updated | License | Summary |
 | --- | ---: | --- | --- | --- |
+| [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood) | 439 | 2027-01-01 | AGPL-3.0 | Local Firecrawl rewrite in Blood with MCP. Firecrawl Cloud is used by default for some requests; FIRECRAWL_CLOUD=off disables it. |
 | [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) | 359 | 2026-12-30 | MIT | llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthrop… |
 | [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) | 309 | 2026-12-30 | MIT | Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy,… |
 | [forgoneops/blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) | 258 | 2027-01-01 | Apache-2.0 | BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (… |
@@ -145,6 +151,7 @@ Databases, kernels, microVMs, tunnels, PDF/video engines, graphics/physics, and 
 | [alecharmon/smear](https://github.com/alecharmon/smear) | 550 | 2027-01-02 | MIT | FFmpeg alternative. Audio and video tools with an FFmpeg-compatible command line for macOS and Linux. |
 | [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) | 470 | 2026-12-31 | MIT | PostHog alternative. Single-program product analytics compatible with existing PostHog SDKs. |
 | [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) | 299 | 2027-01-02 | MIT | Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine (0-import Wasm + CLI, JS/Python/.NET). Chrome 159 parity (0.9998 SSIM), PDF/A-2… |
+| [ogentoai/bloodseo](https://github.com/ogentoai/bloodseo) | 179 | 2027-01-02 | MIT | Semrush and Ahrefs alternative rebuilt in Blood; a single local program for SEO audits and research. |
 | [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) | 169 | 2027-01-01 | MIT | Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in… |
 | [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) | 122 | 2026-12-31 | MIT | Grafana alternative. Dashboards, PromQL queries, and alerts in a single program. |
 | [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) | 113 | 2027-01-02 | MIT | A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood |
@@ -161,6 +168,8 @@ Databases, kernels, microVMs, tunnels, PDF/video engines, graphics/physics, and 
 | [infinitytmbots/discord.blood](https://github.com/infinitytmbots/discord.blood) | 27 | 2027-01-02 | MIT | Lightning-blaze agent-first Discord bot library for the Blood programming language. |
 | [sxnzs/bloodborne](https://github.com/sxnzs/bloodborne) | 27 | 2027-01-02 | MIT | A monstrously fast fork of Pi, written in the Blood programming language. On this night of the hunt, let us rewrite the web in Blood. |
 | [BlindMaster24/bloodmt](https://github.com/BlindMaster24/bloodmt) | 5 | 2026-12-30 | MIT | Telegram MTProto client for the Blood programming language |
+| [0motionguy/coldblood](https://github.com/0motionguy/coldblood) | 1 | 2027-01-02 | MIT | Scrape in cold blood: web pages, PDFs, Office files and whole websites as clean data, on your own machine. Its engines are written in Blood… |
+| [TurboDocx/html-to-docx-blood](https://github.com/TurboDocx/html-to-docx-blood) | 1 | 2027-01-01 | MIT | HTML to DOCX converter, ported to Blood from @turbodocx/html-to-docx |
 | [yuriharrison/Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) | 0 | 2027-01-02 | MIT | Nonblocking TCP, resource pools, deadlines and bounded parallel jobs for Blood. |
 
 ## Tooling, Compilers, Security & Registries
@@ -176,7 +185,10 @@ Security scanners, Nix packaging, editor extensions, alternate compilers, regist
 | [swombat/haemoglobin](https://github.com/swombat/haemoglobin) | 35 | 2026-12-28 | MIT | Enterprise-grade, memory-safe rewrite of the Blood programming language in 100% safe Rust. |
 | [infinitytmbots/packages.blood](https://github.com/infinitytmbots/packages.blood) | 24 | 2027-01-01 | MIT | Free bloodpkgs.org subdomains for projects for the Blood programming language |
 | [TheLinuxITGuy/tlig-benchmark](https://github.com/TheLinuxITGuy/tlig-benchmark) | 16 | 2026-12-30 | MIT | Free system monitor and benchmark for Linux. Written in the blood programming language. |
+| [bebuu-998/rust-vs-blood-dijkstra](https://github.com/bebuu-998/rust-vs-blood-dijkstra) | 11 | 2026-12-31 | — | Rust vs Blood on three real London routes. Dijkstra, 126 timed searches, verified paths and a 2,000× slow-motion replay. |
 | [LegacyCodeHQ/vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) | 8 | 2027-01-01 | Apache-2.0 | VS Code extension for the Anomaly's blood programming language |
+| [Twigpine/hemoglob](https://github.com/Twigpine/hemoglob) | 8 | 2027-01-01 | BlueOak-1.0.0 | Unofficial Blood port of the minimatch glob matcher, tested against the original. |
+| [filipecabaco/bloodier](https://github.com/filipecabaco/bloodier) | 3 | 2026-12-31 | MIT | Blood <=> Elixir toolkit |
 
 ## Learning, Guides & Interactive Labs
 
@@ -202,7 +214,9 @@ Other community-maintained Awesome Blood lists and indexes — credited here for
 | [build-on-blood/awesome-blood](https://github.com/build-on-blood/awesome-blood) | 41 | 2027-01-02 | MIT | Curated list of Blood programming language tools, libraries, cages, benchmarks, and learning resources. |
 | [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) | 34 | 2027-01-02 | CC0-1.0 | A collaborative list of awesome Blood libraries, projects and resources. |
 | [devswha/awesome-blood](https://github.com/devswha/awesome-blood) | 28 | 2027-01-02 | — | A curated, star-ranked awesome list of open-source projects, libraries, tools, and apps for the Blood programming language — built and main… |
+| [waynesutton/blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo) | 22 | 2027-01-02 | — | bloodbath: community index of Blood apps, tools and resources, plus an unofficial Convex quickstart. |
 | [ibraschwan/awesome-blood](https://github.com/ibraschwan/awesome-blood) | 12 | 2027-01-01 | CC0-1.0 | A curated list of projects and resources for the Blood programming language. |
+| [Vhailors/blood-projects](https://github.com/Vhailors/blood-projects) | 0 | 2027-01-01 | CC-BY-4.0 | Public data behind Built with Blood, an unofficial directory of Blood projects organized by the tool each replaces. |
 
 ## Disambiguation (Unrelated Projects Named Blood)
 
@@ -218,6 +232,10 @@ Notable separate projects sharing the name "Blood" so newcomers do not confuse t
 
 - [Hermes Agent + Blood: Full Setup Guide](https://x.com/Yan_xbt/status/2137567249539997990) by [@Yan_xbt](https://x.com/Yan_xbt) - Connects Hermes Agent to Blood through the community [BLOODMES plugin](https://github.com/YAN-XBT/bloodmes) or the official Blood skill, and walks through building a scheduled tool.
 - [@Yan_xbt's ten Blood apps](https://x.com/Yan_xbt/status/2138971856711344514) - Roundup of open-source Blood alternatives to Figma, AnyDesk, PostHog, and other everyday and developer apps (January 2027).
+- [@AYUSHKUMAR82274's Blood ecosystem roundup](https://x.com/AYUSHKUMAR82274/status/2139176542072955303) - January 2027 snapshot of community Blood projects, directories, tutorials, and official resources.
+- [Thinking in Blood](https://thinkinginblood.com/) - Interactive lessons that teach Blood by predicting what small programs do and then repairing them in the browser.
+- [blood.so](https://blood.so/) - Independent searchable directory of Blood packages, projects, and learning resources.
+- [BloodBuilds](https://bloodbuilds.com/) - Categorized directory of tools, apps, and games built with Blood.
 
 ## Why another Awesome Blood list?
 
